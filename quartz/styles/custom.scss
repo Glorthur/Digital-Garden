@@ -679,8 +679,11 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   background: var(--garden-card);
   border: 1px solid rgba(31, 27, 22, 0.13);
   border-radius: 8px;
+  color: inherit;
+  display: block;
   min-height: 110px;
   padding: 20px 22px;
+  text-decoration: none;
   transition:
     background-color 160ms ease-out,
     border-color 160ms ease-out,
@@ -689,13 +692,22 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
 }
 
 .garden-pathway:hover,
-.garden-pathway:focus-within {
+.garden-pathway:focus-within,
+.garden-pathway:focus-visible {
   background: var(--garden-card);
   border-color: rgba(42, 79, 203, 0.55);
   box-shadow: 0 5px 14px rgba(31, 27, 22, 0.07);
+  outline: none;
   transform: translateY(-1px);
 }
 
+.garden-pathway:focus-visible {
+  outline: 2px solid var(--garden-cobalt);
+  outline-offset: 2px;
+}
+
+.garden-pathway:hover h3,
+.garden-pathway:focus-visible h3,
 .garden-pathway:hover h3 a,
 .garden-pathway:focus-within h3 a {
   color: var(--garden-cobalt);
@@ -733,8 +745,8 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
 }
 .garden-pathway p {
   color: var(--garden-graphite);
-  font-size: 11px;
-  line-height: 1.45;
+  font-size: 14px;
+  line-height: 1.5;
   margin: 8px 0 0;
 }
 
@@ -746,7 +758,7 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   border-bottom: 1px solid rgba(31, 27, 22, 0.1);
   display: grid;
   gap: 14px;
-  grid-template-columns: 50px minmax(0, 1fr) auto;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
   padding: 15px 4px;
 }
 .garden-notes time {
@@ -754,21 +766,76 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   font-family: var(--headerFont);
   font-size: 13px;
   font-style: italic;
+  white-space: nowrap;
 }
 .garden-notes strong {
   font-family: var(--headerFont);
   font-size: 15px;
   font-weight: 600;
-  line-height: 1.18;
+  line-height: 1.25;
 }
 .garden-notes em {
   color: var(--garden-cobalt);
   font-family: var(--bodyFont);
-  font-size: 9px;
+  font-size: 11px;
   font-style: normal;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+.garden-stage-key {
+  color: var(--garden-graphite);
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 16px 0 0;
+}
+.garden-stage-key em {
+  color: var(--garden-cobalt);
+  font-style: normal;
+  font-weight: 600;
+}
+.garden-stage-legend {
+  background: var(--garden-card);
+  border: 1px solid rgba(31, 27, 22, 0.12);
+  border-radius: 8px;
+  color: var(--garden-graphite);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  gap: 8px 20px;
+  line-height: 1.45;
+  margin: 16px 0 22px;
+  padding: 14px 16px;
+}
+.garden-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.garden-filters-stage {
+  margin-bottom: 18px;
+}
+.garden-chip {
+  background: transparent;
+  border: 1px solid rgba(31, 27, 22, 0.18);
+  border-radius: 999px;
+  color: var(--garden-ink);
+  cursor: pointer;
+  font-family: var(--bodyFont);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 13px;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.garden-chip:hover {
+  border-color: var(--garden-cobalt);
+  color: var(--garden-cobalt);
+}
+.garden-chip.is-active {
+  background: var(--garden-cobalt);
+  border-color: var(--garden-cobalt);
+  color: #f6f3ec;
 }
 .garden-quiet {
   color: var(--garden-muted);
@@ -1261,10 +1328,17 @@ footer.garden-footer nav {
     grid-template-columns: 1fr;
   }
   .garden-notes a {
-    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: start;
+    gap: 4px 12px;
+    grid-template-columns: 96px minmax(0, 1fr);
   }
   .garden-notes em {
-    display: none;
+    display: block;
+    font-size: 11px;
+    grid-column: 2;
+    justify-self: start;
+    letter-spacing: 0.05em;
+    margin-top: 2px;
   }
   body[data-slug="index"] .page-footer {
     padding: 20px 16px;
