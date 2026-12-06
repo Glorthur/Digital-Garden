@@ -37,12 +37,12 @@ title: The Commonplace Book
   <section class="garden-section" aria-labelledby="pathways-title">
     <div class="garden-section-label"><span id="pathways-title">Topic pathways</span><i></i></div>
     <div class="garden-pathways">
-      <a class="garden-pathway" href="./Data--and--Operations/Data-and-Operations"><span>01</span><h3>Data &amp; Operations</h3><p>Process, reporting, CRM hygiene, migration planning, and reliable outputs.</p></a>
-      <a class="garden-pathway" href="./Career--and--Growth/Career-and-Growth"><span>02</span><h3>Career &amp; Growth</h3><p>Communication, positioning, professional habits, and long-term skill-building.</p></a>
-      <a class="garden-pathway" href="./Data--and--Operations/Systems"><span>03</span><h3>Systems</h3><p>How tools and workflows interact, where they break, and how to make them resilient.</p></a>
-      <a class="garden-pathway" href="./Learning"><span>04</span><h3>Learning</h3><p>Study notes, experiments, and drafts that get clearer through writing.</p></a>
-      <a class="garden-pathway" href="./HR--and--People-Ops/HR-and-People-Ops"><span>05</span><h3>HR &amp; People Ops</h3><p>Recruiting operations, HR workflows, and practical team systems.</p></a>
-      <a class="garden-pathway" href="./Personal-Essays/Personal-Essays"><span>06</span><h3>Personal Essays</h3><p>Lessons learned, decisions, work stories, and what I’m building toward.</p></a>
+      <div class="garden-pathway"><span>01</span><h3><a href="./Data--and--Operations/Data-and-Operations">Data &amp; Operations</a></h3><p>Process, reporting, CRM hygiene, migration planning, and reliable outputs.</p></div>
+      <div class="garden-pathway"><span>02</span><h3><a href="./Career--and--Growth/Career-and-Growth">Career &amp; Growth</a></h3><p>Communication, positioning, professional habits, and long-term skill-building.</p></div>
+      <div class="garden-pathway"><span>03</span><h3><a href="./Data--and--Operations/Systems">Systems</a></h3><p>How tools and workflows interact, where they break, and how to make them resilient.</p></div>
+      <div class="garden-pathway"><span>04</span><h3><a href="./Learning">Learning</a></h3><p>Study notes, experiments, and drafts that get clearer through writing.</p></div>
+      <div class="garden-pathway"><span>05</span><h3><a href="./HR--and--People-Ops/HR-and-People-Ops">HR &amp; People Ops</a></h3><p>Recruiting operations, HR workflows, and practical team systems.</p></div>
+      <div class="garden-pathway"><span>06</span><h3><a href="./Personal-Essays/Personal-Essays">Personal Essays</a></h3><p>Lessons learned, decisions, work stories, and what I’m building toward.</p></div>
     </div>
   </section>
 

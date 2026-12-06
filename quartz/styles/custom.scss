@@ -679,11 +679,9 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   background: var(--garden-card);
   border: 1px solid rgba(31, 27, 22, 0.13);
   border-radius: 8px;
-  color: inherit;
-  display: block;
   min-height: 110px;
   padding: 20px 22px;
-  text-decoration: none;
+  position: relative;
   transition:
     background-color 160ms ease-out,
     border-color 160ms ease-out,
@@ -692,22 +690,13 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
 }
 
 .garden-pathway:hover,
-.garden-pathway:focus-within,
-.garden-pathway:focus-visible {
+.garden-pathway:focus-within {
   background: var(--garden-card);
   border-color: rgba(42, 79, 203, 0.55);
   box-shadow: 0 5px 14px rgba(31, 27, 22, 0.07);
-  outline: none;
   transform: translateY(-1px);
 }
 
-.garden-pathway:focus-visible {
-  outline: 2px solid var(--garden-cobalt);
-  outline-offset: 2px;
-}
-
-.garden-pathway:hover h3,
-.garden-pathway:focus-visible h3,
 .garden-pathway:hover h3 a,
 .garden-pathway:focus-within h3 a {
   color: var(--garden-cobalt);
@@ -715,6 +704,11 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   text-decoration-color: rgba(42, 79, 203, 0.45);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+}
+.garden-pathway h3 a:not([role="anchor"])::after {
+  content: "";
+  inset: 0;
+  position: absolute;
 }
 .garden-pathway h3 a {
   color: var(--garden-ink);
