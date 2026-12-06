@@ -795,10 +795,10 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   font-weight: 600;
 }
 .garden-stage-legend {
-  background: var(--garden-card);
+  background: rgba(246, 243, 236, 0.7);
   border: 1px solid rgba(31, 27, 22, 0.12);
   border-radius: 8px;
-  color: var(--garden-graphite);
+  color: var(--garden-graphite, #4a453e);
   display: flex;
   flex-wrap: wrap;
   font-size: 13.5px;
@@ -820,22 +820,70 @@ body[data-slug="index"] .garden-home a.garden-feature-plate {
   background: transparent;
   border: 1px solid rgba(31, 27, 22, 0.18);
   border-radius: 999px;
-  color: var(--garden-ink);
+  color: var(--garden-ink, #1f1b16);
   cursor: pointer;
   font-family: var(--bodyFont);
   font-size: 13px;
   font-weight: 500;
-  padding: 6px 13px;
+  padding: 6px 14px;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 .garden-chip:hover {
-  border-color: var(--garden-cobalt);
-  color: var(--garden-cobalt);
+  border-color: #2a4fcb;
+  color: #2a4fcb;
 }
 .garden-chip.is-active {
-  background: var(--garden-cobalt);
-  border-color: var(--garden-cobalt);
+  background: #2a4fcb;
+  border-color: #2a4fcb;
   color: #f6f3ec;
+}
+.garden-index-list a,
+.garden-index-list a.internal {
+  align-items: baseline;
+  background: transparent !important;
+  border-bottom: 1px solid rgba(31, 27, 22, 0.1);
+  border-radius: 0 !important;
+  color: var(--garden-ink, #1f1b16);
+  display: grid;
+  gap: 4px 16px;
+  grid-template-columns: 112px minmax(0, 1fr);
+  padding: 16px 8px;
+  text-decoration: none;
+  transition: background-color 140ms ease;
+}
+.garden-index-list a:hover,
+.garden-index-list a.internal:hover {
+  background: rgba(42, 79, 203, 0.045) !important;
+}
+.garden-index-list a:hover strong {
+  color: #2a4fcb;
+}
+.garden-index-list time {
+  color: var(--garden-muted, #767067);
+  font-family: var(--headerFont);
+  font-size: 13px;
+  font-style: italic;
+  grid-column: 1;
+  white-space: nowrap;
+}
+.garden-index-list strong {
+  color: var(--garden-ink, #1f1b16);
+  font-family: var(--headerFont);
+  font-size: 16px;
+  font-weight: 600;
+  grid-column: 2;
+  line-height: 1.3;
+}
+.garden-index-list em {
+  color: #2a4fcb;
+  font-family: var(--bodyFont);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  grid-column: 2;
+  letter-spacing: 0.06em;
+  margin-top: 2px;
+  text-transform: uppercase;
 }
 .garden-quiet {
   color: var(--garden-muted);
